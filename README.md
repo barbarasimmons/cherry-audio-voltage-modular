@@ -123,3 +123,4 @@ Preset banks and user patches are kept in the app's data folder under your user 
 Voltage Modular is a product of Cherry Audio. Windows, VST, VST3, and AAX are trademarks of their respective owners. Module availability and plugin formats depend on the edition and installer you download from Cherry Audio.
 
 <!-- m:f32f0d56b5 -->
+
